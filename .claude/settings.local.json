@@ -1,7 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "Bash(dir /B)"
+      "Bash(dir /B)",
+      "Bash(gh repo create:*)",
+      "Bash(git push:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nchore: 添加GitHub操作权限配置\n\n在Claude设置中添加了gh repo create和git push命令的自动允许权限,以便更流畅地进行GitHub仓库创建和代码推送操作。\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
     ],
     "deny": [],
     "ask": []
