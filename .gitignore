@@ -1,0 +1,23 @@
+# Python缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 输出文件(可选:如果不想提交生成的结果文件)
+# Demo_Files/*.xlsx
+
+# 系统文件
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+# Excel BOM 交叉比较工具依赖包
+
+# Excel文件处理库
+openpyxl>=3.0.0
